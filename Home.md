@@ -1,6 +1,6 @@
 Welcome to the Odessy-Wiki wiki!
 Here you will find the notes and wiki pages regarding the Odyssey mod on DayZ Platform.
-
+The best way to read this wiki is by downloading the git repo to your machine and opening it up with "Obsidian". 
 
 1. [[Installation]]  - Instructions for mod installation.
 2. [[MPmission]] - MPmission file configuration.
