@@ -15,7 +15,9 @@ Once the selection has been made it is final.
 
 Here i picked to play for free Stalkers, so i got the access to the starting pool available to the free stalkers. 
 
-![[Pasted image 20240401224853.png]]
+![[Pasted image 20240401224853
+![Pasted image 20240401224407](https://github.com/Sitrixs/Odessy-Wiki/assets/162733237/b7579d48-b58c-4d6c-8aa3-de51ad10e517)
+.png]]
 At the bottom right you can see there are two rows, one has "Points Left" and the other has points used, each faction allocates a number of points to their faction members, these points can be cashed in for the starting gear available in the loot pool for each faction.
 So you can pick and choose either to spend your points on more quality gear but take overall less amount of gear, or grab a lot more gear but of lower quality, so choose wisely, again this is totally up to the server admins how they want to configure their starting gear economy.
 
