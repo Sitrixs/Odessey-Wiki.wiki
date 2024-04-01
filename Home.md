@@ -1,4 +1,4 @@
-Welcome to the Odessy-Wiki wiki!
+Welcome to the Odessey-Wiki wiki!
 Here you will find the notes and wiki pages regarding the Odyssey mod on DayZ Platform.
 The best way to read this wiki is by downloading the git repo to your machine and opening it up with "Obsidian". 
 
